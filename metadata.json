@@ -1,0 +1,6 @@
+{
+  "name": "Shania Wellness Skin",
+  "description": "Experiencias de bienestar personalizadas, cosmetología facial y corporal y masoterapia profesional en Barranquilla, Colombia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
